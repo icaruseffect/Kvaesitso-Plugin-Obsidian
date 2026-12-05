@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Kvaesitso Plugin for Obsidian</string>
+    <string name="plugin_package_name">Obsidian integration</string>
+    <string name="plugin_name">Obsidian</string>
+    <string name="plugin_description">Search notes in your Obsidian vaults</string>
+    <string name="plugin_package_description">Search notes from your Obsidian vaults directly from the Kvaesitso search</string>
+    <string name="plugin_author">Your Name</string>
+    <string name="plugin_state_setup_required">Select the folder of an Obsidian vault to enable searching your notes.</string>
+    <plurals name="plugin_state_ready">
+        <item quantity="one">Searching %1$d Obsidian vault</item>
+        <item quantity="other">Searching %1$d Obsidian vaults</item>
+    </plurals>
+    <string name="settings_title">Obsidian vaults</string>
+    <string name="settings_description">Select the folders of your Obsidian vaults. Notes (.md files) inside these folders will appear in the Kvaesitso search.</string>
+    <string name="add_vault">Add vault folder</string>
+    <string name="remove_vault">Remove</string>
+    <string name="no_vaults">No vault selected yet.</string>
+    <string name="vault_grant_failed">Could not get access to the selected folder.</string>
+</resources>
