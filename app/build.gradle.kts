@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "dev.kvaesitso.plugin.obsidian"
-    compileSdk = 34
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "dev.kvaesitso.plugin.obsidian"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0.0"
     }
